@@ -1,11 +1,28 @@
-[🇬🇧 English](README_EN.md) | [🇷🇺 Русский](README.md)
+<div align="center">
 
-# 🛡️ SKILLs Security Scanner (GUI for NVIDIA SkillSpector)
+   # 🛡️ SKILLs Security Scanner (GUI for NVIDIA SkillSpector)
 
-![Version](https://img.shields.io/badge/version-0.1%20Alpha-52B765)
-![License](https://img.shields.io/badge/license-GPL%20v3-blue)
-![Python](https://img.shields.io/badge/python-3.10%2B-yellow)
-![Core](https://img.shields.io/badge/core-NVIDIA%20SkillSpector-76B900)
+   ![Version](https://img.shields.io/badge/version-0.1_Alpha-52B765)
+   ![License](https://img.shields.io/badge/license-GPL%20v3-blue)
+   ![Python](https://img.shields.io/badge/python-3.10%2B-yellow)
+   ![Core](https://img.shields.io/badge/core-NVIDIA%20SkillSpector-76B900)
+
+  <a href="https://boosty.to/artgourieff" target="_blank">
+    <img src="https://lovemet.ru/img/boosty.jpg" width="108" alt="Support Me on Boosty"/>
+    <br>
+    <sup>
+      Support the Author
+    </sup>
+  </a>
+
+  <a href="https://t.me/reactor_faceswap" target="_blank"><img src="https://img.shields.io/badge/ReActor-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white&labelColor=blue"></img></a>
+  <a href="https://t.me/artgourieff" target="_blank"><img src="https://img.shields.io/badge/ArtGourieff-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white&labelColor=blue"></img></a>
+
+  <hr>
+
+**🇬🇧 English** | [🇷🇺 Русский](README.md)
+
+</div>
 
 A lightweight, user-friendly desktop GUI wrapper for **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)** — a security scanner for AI agent skills (`SKILL.md`, scripts, archives, and repositories).
 
@@ -95,7 +112,7 @@ Requires **Python 3.10+**.
 
 ---
 
-## 🙏 Credits & License
+## License
 
-* **GUI Wrapper:** Developed by **ArtGourieff**. Licensed under the **[GNU General Public License v3.0 (GPL v3)](LICENSE)** (required by PyQt6).
+* **GUI Wrapper:** Licensed under the **[GNU General Public License v3.0 (GPL v3)](LICENSE)** (required by PyQt6).
 * **Core Engine:** Powered by **[NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)**, licensed under the **Apache License 2.0**.
