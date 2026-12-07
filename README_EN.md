@@ -1,3 +1,5 @@
+**🇬🇧 English** | [🇷🇺 Русский](README.md)
+
 <div align="center">
 
    # 🛡️ SKILLs Security Scanner (GUI for NVIDIA SkillSpector)
@@ -19,8 +21,6 @@
   <a href="https://t.me/artgourieff" target="_blank"><img src="https://img.shields.io/badge/ArtGourieff-2CA5E0?style=for-the-badge&logo=Telegram&logoColor=white&labelColor=blue"></img></a>
 
   <hr>
-
-**🇬🇧 English** | [🇷🇺 Русский](README.md)
 
 </div>
 
